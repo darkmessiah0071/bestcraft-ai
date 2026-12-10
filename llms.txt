@@ -1,22 +1,26 @@
 # BestCraft AI
 
-> AI-powered Chrome extension for Minecraft players. Get instant crafting recipes, mob strategies, building tips, redstone help, and 1.21 Tricky Trials guides — powered by on-device Gemini Nano AI.
+> AI-powered Chrome extension for Minecraft players (version 1.4.0). Get instant crafting recipes, mob strategies, building tips, redstone help and the latest 26.x update guides — from an offline knowledge base, with optional on-device Gemini Nano AI.
 
-BestCraft AI is a free Chrome browser extension that serves as an intelligent Minecraft assistant. It answers questions about crafting recipes, combat strategies, building techniques, redstone circuits, and survival tips. It is updated for Minecraft 1.21 (Tricky Trials) and covers both Java Edition and Bedrock Edition.
+BestCraft AI is a free Chrome browser extension that serves as an intelligent Minecraft assistant. It answers questions about crafting recipes, combat strategies, building techniques, redstone circuits, and survival tips. Version 1.4.0 is updated for the latest Minecraft 26.x updates and covers both Java Edition and Bedrock Edition.
 
 ## Key Features
 
-- **Crafting Recipes**: Complete recipes for all 300+ craftable items including new 1.21 items (Mace, Crafter block)
-- **Mob Strategies**: Combat tactics for every hostile mob including new 1.21 mobs (Breeze, Bogged)
+- **Crafting Recipes**: Crafting recipes with ingredients and grid layouts, including the latest additions
+- **Mob Strategies**: Combat tactics for hostile mobs including Creepers, Wardens, the Ender Dragon and the Wither
 - **Building Tips**: Ideas and techniques for all skill levels
 - **Redstone Help**: Step-by-step circuit and automation guides
-- **Survival Guides**: Nether, End, enchanting, farming
-- **On-device AI**: Uses Chrome's Gemini Nano — no data leaves the device
-- **Privacy-first**: No tracking, no account required, no data collection
+- **Survival Guides**: Nether, End, Trial Chambers and structure guides, enchanting, farming
+- **Latest Updates**: What's new in Minecraft — 26.1 baby mobs and Golden Dandelion, 26.2 Sulfur Cube and Sulfur Caves, 1.21.11 spears and Nautilus, and more
+- **Offline Knowledge Base**: 110+ answers, instant, no internet needed
+- **Quick Buttons**: One-click Craft, Combat, Build, Redstone, Survive, Guides and New buttons
+- **Local Chat History**: Chat history saved locally on your device
+- **Optional On-device AI**: Gemini Nano (Chrome 138+, supported hardware) for open-ended questions — no data leaves the device
+- **Privacy-first**: All processing on-device, no data sent externally, no tracking, no account required
 
 ## Pricing
 
-- Free: 10 questions/day, 200+ curated tips
+- Free (Starter): daily questions from the 110+ offline answers
 - Monthly Premium: $4.99/month — unlimited questions, full Gemini Nano AI
 - Yearly Premium: $49.99/year (save 17%)
 - Lifetime Premium: $84.99 one-time payment
@@ -26,12 +30,13 @@ BestCraft AI is a free Chrome browser extension that serves as an intelligent Mi
 - Platform: Google Chrome extension (Manifest V3)
 - AI Engine: Chrome's built-in Gemini Nano (Prompt API) with rule-based fallback
 - Privacy: All processing on-device, only extensionpay.com contacted for subscription verification
+- Version: 1.4.0
 - Permissions: storage, alarms (minimal)
 
 ## Links
 
-- Chrome Web Store: https://chromewebstore.google.com/detail/bestcraft-minecraft-tips-/lboonnpdebnjagipoeapkdoojdbnjbdg
-- Privacy Policy: https://darkmessiah0071.github.io/bestcraft-ai/privacy.html
+- Chrome Web Store: https://chromewebstore.google.com/detail/bestcraft-minecraft-tipsg/lboonnpdebnjaglpoeapkdoojdbnjbdg
+- Privacy Policy: https://bestcraftai.com/privacy.html
 - GitHub: https://github.com/darkmessiah0071/bestcraft-ai
 
 ## Disclaimer
